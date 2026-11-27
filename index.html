@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfwork operatori JS 4</title>
+</head>
+<body>
+    
+    <script>
+        // Inizializzazione delle due variabili
+        let numeroTotaleGatti = 14;
+        let numeroGattiInFila = 6;
+
+        // Calcolo del numero delle file 
+        let numeroFile = Math.floor(numeroTotaleGatti / numeroGattiInFila);        
+        
+        // Calcolo dei gatti che servono per completare la fila
+        let numeroGattiPerCompletareFila = numeroTotaleGatti % numeroGattiInFila;
+
+        // Calcolo dei gatti avanzati
+        let numeroGattiAvanzati = numeroGattiInFila - numeroGattiPerCompletareFila;
+
+        console.log(`Ci sono ${numeroFile} file di gatti e ne mancano ${numeroGattiPerCompletareFila} per una nuova fila, con un avanzo di ${numeroGattiAvanzati}`);
+        
+
+    </script>
+</body>
+</html>
